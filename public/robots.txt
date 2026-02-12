@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /shala-admin
+Disallow: /#shala-admin
